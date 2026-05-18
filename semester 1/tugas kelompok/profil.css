@@ -1,0 +1,72 @@
+header {
+color: rgb(244, 16, 16);
+background-color: rgb(197, 188, 188);
+display: flex;
+justify-content: center;
+padding: 0px 20px;
+}
+
+ ul {
+list-style: none;
+display: flex;
+ gap: 30px ;
+}
+
+ ul li a {
+color: rgb(114, 113, 113);
+text-decoration: none;
+font-size: 16px;
+transition: color 0.3;
+}
+
+.nama {
+    font-size: 22px;
+    margin: 12px 0 6px;
+}
+
+
+.PENGALAMAN{
+    display: inline-block;
+    color: rgb(22, 21, 21);
+    padding: 6px 12px;
+    border-radius: 999px;
+
+    font-weight: 600;
+    margin: 4px;
+    /* font-size: 22px; */
+}
+
+KETERANGAN {
+    font-size: 14px;
+    color: rgba(208, 208, 213, 0.826);
+    margin-top: 14px;
+    line-height: 1,5;
+}
+
+header {
+color: rgb(244, 16, 16);
+background-color: rgb(197, 188, 188);
+}
+
+ ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+ ul li a {
+color: rgb(114, 113, 113);
+text-decoration: none;
+font-size: 16px;
+transition: color 0.3;
+}
+
+body{
+    background-color: rgba(197, 188, 188, 0.901);
+    text-align: center;
+    font-size: 18px;
+}
+
+main{
+    justify-content: center;
+}

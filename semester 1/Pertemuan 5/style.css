@@ -1,0 +1,29 @@
+header {
+    color: aliceblue;
+    background-color: blue;
+    height: 15vh;
+}
+
+main {
+    color: antiquewhite;
+    background-color: black;
+    height: 50vh;
+}
+
+footer {
+    color: antiquewhite;
+    background-color: chocolate;
+    height: 30vh ;
+}
+
+body {
+    width: 100%;
+    text-align: center;
+
+
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}

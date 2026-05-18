@@ -1,0 +1,12 @@
+body {
+    background-color: aqua;
+    text-align: center;
+}
+
+.kotak {
+    margin: 100px auto;
+    border: 5px solid #000;
+    padding: 20px;
+    width: 250px;
+    background-color: #fff;
+}
